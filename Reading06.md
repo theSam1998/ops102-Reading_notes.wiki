@@ -23,6 +23,7 @@
 - What are the advantages and disadvantages when looking at different models of router/types of internet connection?
 - When would it be a better choice to use a different router?
 - What are the best situations in which to use a WRT54GL, and what are the worst?
-- What does having open source software improve on a router?
+- What does having open source software improve on a router? <br>
+The open source community provides network protection and a longer shelf-life for the device that is responsible for protecting all your devices, internet, and personal data. Imagine improved and increased network stability (no more reboots), advanced bandwidth, wireless signal controls, and more. - quote from https://www.flashrouters.com/router-basics/open-source-firmware
 - How does a kernel function within something like a WIFI router?
 - what are the benefits to flashing/modifying the software on that router, how are some ways you could get it to perform more according to your needs using this?
